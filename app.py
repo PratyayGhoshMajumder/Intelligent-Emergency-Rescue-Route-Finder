@@ -64,7 +64,23 @@ st.title('Intelligent Emergency Rescue Route Finder')
 st.caption('Academic research prototype — not for live emergency navigation.')
 # Resolve relative result paths against this app's folder, not the current terminal directory.
 base = Path(__file__).resolve().parent
-folder = Path(st.sidebar.text_input('Experiment output folder', 'results')).expanduser()
+# Identify the directory containing app.py
+base = Path(__file__).resolve().parent
+
+# Automatically detect the results folder
+default_folder = (
+    'results'
+    if (base / 'results' / 'routing_network.graphml').exists()
+    else '.'
+)
+
+# Select the available experiment output directory
+folder = Path(
+    st.sidebar.text_input(
+        'Experiment output folder',
+        default_folder
+    )
+).expanduser()
 if not folder.is_absolute():
     folder = base / folder
 if not (folder/'routing_network.graphml').exists():  # Require completed experiment first.
