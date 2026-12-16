@@ -1,0 +1,19 @@
+                           sum  count
+scenario    algorithm                
+Blockage    A*              10     10
+            Dijkstra        10     10
+            Risk A*         10     10
+            Risk Dijkstra   10     10
+Congestion  A*              10     10
+            Dijkstra        10     10
+            Risk A*         10     10
+            Risk Dijkstra   10     10
+Normal      A*              10     10
+            Dijkstra        10     10
+            Risk A*         10     10
+            Risk Dijkstra   10     10
+Unreachable A*              10     10
+            Dijkstra        10     10
+            Risk A*         10     10
+            Risk Dijkstra   10     10
+Passed 160 of 160 independent checks.

@@ -1,0 +1,329 @@
+RAW SHAPE: (101525, 44) 
+ collision_index  collision_year collision_ref_no  location_easting_osgr  location_northing_osgr  longitude  latitude  police_force  collision_severity  number_of_vehicles  number_of_casualties       date  day_of_week  time  local_authority_district local_authority_ons_district local_authority_highway local_authority_highway_current  first_road_class  first_road_number  road_type  speed_limit  junction_detail_historic  junction_detail  junction_control  second_road_class  second_road_number  pedestrian_crossing_human_control_historic  pedestrian_crossing_physical_facilities_historic  pedestrian_crossing  light_conditions  weather_conditions  road_surface_conditions  special_conditions_at_site  carriageway_hazards_historic  carriageway_hazards  urban_or_rural_area  did_police_officer_attend_scene_of_accident  trunk_road_flag lsoa_of_accident_location  enhanced_severity_collision  collision_injury_based  collision_adjusted_severity_serious  collision_adjusted_severity_slight
+  202517M101925            2025        17M101925               447673.0                519279.0   -1.26420  54.56650            17                   3                   1                     1 04/02/2025            3 15:00                        -1                    E06000002               E06000002                       E06000002                 4               6541          6           30                        -1                0                -1                  0                  -1                                          -1                                                -1                   13                 1                   1                        1                          -1                            -1                    0                    1                                            1                2                 E01012014                            3                       1                                  0.0                                 1.0
+  202517L205225            2025        17L205225               454611.0                518597.0   -1.15704  54.55967            17                   3                   2                     1 07/05/2025            4 09:35                        -1                    E06000003               E06000003                       E06000003                 5                  0          6           30                        -1                0                -1                  0                  -1                                          -1                                                -1                    0                 1                   1                        1                          -1                            -1                    0                    1                                            1                2                 E01012173                            3                       1                                  0.0                                 1.0
+  2025070971700            2025        070971700               354476.0                382656.0   -2.68516  53.33884             7                   3                   2                     2 27/11/2025            5 18:18                        -1                    E06000006               E06000006                       E06000006                 6                  0          6           30                        -1               13                 2                  6                   0                                          -1                                                -1                   15                 4                   1                        2                          -1                            -1                    0                    2                                            1                2                 E01012444                            3                       1                                  0.0                                 1.0
+  2025070403274            2025        070403274               361793.0                393163.0   -2.57655  53.43386             7                   3                   2                     1 15/05/2025            5 16:30                        -1                    E06000007               E06000007                       E06000007                 5                  0          6           40                        -1                0                -1                  0                  -1                                          -1                                                -1                    0                 1                   1                        1                          -1                            -1                    0                    2                                            3                2                 E01012468                            3                       1                                  0.0                                 1.0
+  2025071000604            2025        071000604               366083.0                389327.0   -2.51157  53.39967             7                   3                   7                     1 08/12/2025            2 07:45                        -1                    E06000007               E06000007                       E06000007                 1                  6          3           70                        -1                0                -1                  0                  -1                                          -1                                                -1                   -1                 4                   1                        2                          -1                            -1                    0                    2                                            1                1                 E01012551                            3                       1                                  0.0                                 1.0
+
+TYPES:
+ collision_index                                      object
+collision_year                                        int64
+collision_ref_no                                     object
+location_easting_osgr                               float64
+location_northing_osgr                              float64
+longitude                                           float64
+latitude                                            float64
+police_force                                          int64
+collision_severity                                    int64
+number_of_vehicles                                    int64
+number_of_casualties                                  int64
+date                                                 object
+day_of_week                                           int64
+time                                                 object
+local_authority_district                              int64
+local_authority_ons_district                         object
+local_authority_highway                              object
+local_authority_highway_current                      object
+first_road_class                                      int64
+first_road_number                                     int64
+road_type                                             int64
+speed_limit                                           int64
+junction_detail_historic                              int64
+junction_detail                                       int64
+junction_control                                      int64
+second_road_class                                     int64
+second_road_number                                    int64
+pedestrian_crossing_human_control_historic            int64
+pedestrian_crossing_physical_facilities_historic      int64
+pedestrian_crossing                                   int64
+light_conditions                                      int64
+weather_conditions                                    int64
+road_surface_conditions                               int64
+special_conditions_at_site                            int64
+carriageway_hazards_historic                          int64
+carriageway_hazards                                   int64
+urban_or_rural_area                                   int64
+did_police_officer_attend_scene_of_accident           int64
+trunk_road_flag                                       int64
+lsoa_of_accident_location                            object
+enhanced_severity_collision                           int64
+collision_injury_based                                int64
+collision_adjusted_severity_serious                 float64
+collision_adjusted_severity_slight                  float64 
+MISSING:
+ collision_index                                     0
+collision_year                                      0
+collision_ref_no                                    0
+location_easting_osgr                               2
+location_northing_osgr                              2
+longitude                                           2
+latitude                                            2
+police_force                                        0
+collision_severity                                  0
+number_of_vehicles                                  0
+number_of_casualties                                0
+date                                                0
+day_of_week                                         0
+time                                                0
+local_authority_district                            0
+local_authority_ons_district                        0
+local_authority_highway                             0
+local_authority_highway_current                     0
+first_road_class                                    0
+first_road_number                                   0
+road_type                                           0
+speed_limit                                         0
+junction_detail_historic                            0
+junction_detail                                     0
+junction_control                                    0
+second_road_class                                   0
+second_road_number                                  0
+pedestrian_crossing_human_control_historic          0
+pedestrian_crossing_physical_facilities_historic    0
+pedestrian_crossing                                 0
+light_conditions                                    0
+weather_conditions                                  0
+road_surface_conditions                             0
+special_conditions_at_site                          0
+carriageway_hazards_historic                        0
+carriageway_hazards                                 0
+urban_or_rural_area                                 0
+did_police_officer_attend_scene_of_accident         0
+trunk_road_flag                                     0
+lsoa_of_accident_location                           0
+enhanced_severity_collision                         0
+collision_injury_based                              0
+collision_adjusted_severity_serious                 0
+collision_adjusted_severity_slight                  0
+
+NEGATIVE NUMERIC VALUES:
+ collision_year                                           0
+location_easting_osgr                                    0
+location_northing_osgr                                   0
+longitude                                            86359
+latitude                                                 0
+police_force                                             0
+collision_severity                                       0
+number_of_vehicles                                       0
+number_of_casualties                                     0
+day_of_week                                              0
+local_authority_district                            101525
+first_road_class                                         6
+first_road_number                                        6
+road_type                                                0
+speed_limit                                              0
+junction_detail_historic                             87871
+junction_detail                                       6701
+junction_control                                     44487
+second_road_class                                      171
+second_road_number                                   25105
+pedestrian_crossing_human_control_historic           87852
+pedestrian_crossing_physical_facilities_historic     87851
+pedestrian_crossing                                   6527
+light_conditions                                        16
+weather_conditions                                       0
+road_surface_conditions                                634
+special_conditions_at_site                           87858
+carriageway_hazards_historic                         87852
+carriageway_hazards                                   5346
+urban_or_rural_area                                      0
+did_police_officer_attend_scene_of_accident              0
+trunk_road_flag                                       7108
+enhanced_severity_collision                          13677
+collision_injury_based                                   0
+collision_adjusted_severity_serious                      0
+collision_adjusted_severity_slight                       0
+
+CLEAN SHAPE: (101525, 54) Removed: 0 
+Date range: 2025-01-01 00:00:00 2025-12-31 00:00:00
+
+FEATURE MISSING:
+ first_road_class               6
+road_type                      0
+junction_detail             6701
+junction_control           44487
+light_conditions              16
+weather_conditions             0
+road_surface_conditions      634
+urban_or_rural_area            0
+speed_limit                    0
+latitude                       2
+longitude                      2
+hour_sin                       0
+hour_cos                       0
+weekday_sin                    0
+weekday_cos                    0 
+SUMMARY:
+        speed_limit    latitude   longitude    hour_sin    hour_cos  weekday_sin  weekday_cos
+count   101525.000  101523.000  101523.000  101525.000  101525.000   101525.000   101525.000
+mean        35.771      52.376      -1.224      -0.289      -0.282        0.038       -0.048
+std         14.638       1.308       1.357       0.676       0.616        0.698        0.714
+min         20.000      49.913      -7.418      -1.000      -1.000       -0.975       -0.901
+25%         30.000      51.464      -2.119      -0.906      -0.819       -0.434       -0.901
+50%         30.000      51.889      -1.139      -0.526      -0.446        0.000       -0.223
+75%         40.000      53.326      -0.138       0.280       0.131        0.782        0.623
+max         70.000      60.345       1.756       1.000       1.000        0.975        1.000
+
+CLASS COUNTS:
+ severity_label
+Slight     74881
+Serious    25191
+Fatal       1453
+
+MONTHLY TABLE:
+ severity_label  Fatal  Serious  Slight
+month                                 
+1                  99     1867    6197
+2                  87     1669    5399
+3                 128     2069    6254
+4                 131     2115    6069
+5                 129     2272    6448
+6                 117     2252    6356
+7                 128     2189    6445
+8                 141     2244    5933
+9                 114     2154    6313
+10                132     2091    6390
+11                119     2162    6907
+12                128     2107    6170 
+ROAD TYPE TABLE:
+ severity_label  Fatal  Serious  Slight
+road_type                             
+1.0                43     1280    5472
+2.0                 6      487    1905
+3.0               268     3320   11022
+6.0              1119    19588   53443
+7.0                17      307    1295
+9.0                 0      209    1744 
+WEATHER PROPORTIONS:
+ severity_label      Fatal  Serious  Slight
+weather_conditions                        
+1.0                 0.015    0.253   0.732
+2.0                 0.013    0.247   0.739
+3.0                 0.009    0.277   0.715
+4.0                 0.024    0.298   0.678
+5.0                 0.015    0.266   0.719
+6.0                 0.000    0.105   0.895
+7.0                 0.032    0.289   0.678
+8.0                 0.006    0.202   0.792
+9.0                 0.001    0.123   0.875
+Train 70292 2025-01-01 00:00:00 2025-09-12 00:00:00 {0: 1005, 1: 17536, 2: 51751}
+Validation 15342 2025-09-13 00:00:00 2025-11-06 00:00:00 {0: 220, 1: 3803, 2: 11319}
+Test 15891 2025-11-07 00:00:00 2025-12-31 00:00:00 {0: 228, 1: 3852, 2: 11811}
+Encoded inputs: 58
+ANN epoch 1: train loss 1.0528, val loss 1.0399, val macro F1 0.3256
+ANN epoch 2: train loss 1.0086, val loss 1.0414, val macro F1 0.3308
+ANN epoch 3: train loss 1.0034, val loss 1.0408, val macro F1 0.3318
+ANN epoch 4: train loss 0.9994, val loss 1.0417, val macro F1 0.3206
+ANN epoch 5: train loss 0.9970, val loss 1.0476, val macro F1 0.3266
+ANN epoch 6: train loss 0.9940, val loss 1.0493, val macro F1 0.3229
+ANN epoch 7: train loss 0.9895, val loss 1.0528, val macro F1 0.3309
+
+VALIDATION MACRO F1: {'Majority baseline': 0.2830351449683058, 'Random Forest': 0.373547490681113, 'XGBoost': 0.35156659014210484, 'Deep ANN': 0.3317620551497124} 
+SELECTED: Random Forest
+
+ Majority baseline 
+               precision    recall  f1-score   support
+
+       Fatal       0.00      0.00      0.00       228
+     Serious       0.00      0.00      0.00      3852
+      Slight       0.74      1.00      0.85     11811
+
+    accuracy                           0.74     15891
+   macro avg       0.25      0.33      0.28     15891
+weighted avg       0.55      0.74      0.63     15891
+ 
+CONFUSION MATRIX:
+ [[    0     0   228]
+ [    0     0  3852]
+ [    0     0 11811]]
+
+ Random Forest 
+               precision    recall  f1-score   support
+
+       Fatal       0.06      0.30      0.09       228
+     Serious       0.30      0.30      0.30      3852
+      Slight       0.78      0.71      0.74     11811
+
+    accuracy                           0.61     15891
+   macro avg       0.38      0.44      0.38     15891
+weighted avg       0.65      0.61      0.63     15891
+ 
+CONFUSION MATRIX:
+ [[  68   66   94]
+ [ 370 1169 2313]
+ [ 787 2605 8419]]
+
+ XGBoost 
+               precision    recall  f1-score   support
+
+       Fatal       0.04      0.43      0.07       228
+     Serious       0.30      0.35      0.32      3852
+      Slight       0.79      0.60      0.68     11811
+
+    accuracy                           0.53     15891
+   macro avg       0.38      0.46      0.36     15891
+weighted avg       0.66      0.53      0.58     15891
+ 
+CONFUSION MATRIX:
+ [[  98   59   71]
+ [ 704 1338 1810]
+ [1673 3095 7043]]
+
+ Deep ANN 
+               precision    recall  f1-score   support
+
+       Fatal       0.04      0.54      0.07       228
+     Serious       0.30      0.18      0.22      3852
+      Slight       0.78      0.68      0.72     11811
+
+    accuracy                           0.55     15891
+   macro avg       0.37      0.46      0.34     15891
+weighted avg       0.65      0.55      0.59     15891
+ 
+CONFUSION MATRIX:
+ [[ 122   31   75]
+ [ 925  691 2236]
+ [2205 1610 7996]]
+
+MODEL COMPARISON:
+             model  validation_macro_f1  accuracy  balanced_accuracy  macro_precision  macro_recall  macro_f1  weighted_f1  kappa  macro_roc_auc  log_loss  train_seconds  inference_seconds
+Majority baseline               0.2830    0.7433             0.3333           0.2478        0.3333    0.2842       0.6338 0.0000         0.5000    9.2542         0.0010             0.0001
+    Random Forest               0.3735    0.6076             0.4382           0.3792        0.4382    0.3805       0.6279 0.0959         0.6212    0.8461         2.8173             0.0843
+          XGBoost               0.3516    0.5336             0.4578           0.3756        0.4578    0.3575       0.5837 0.0887         0.6261    0.9271         1.1571             0.0482
+         Deep ANN               0.3318    0.5543             0.4638           0.3699        0.4638    0.3389       0.5926 0.0704         0.6148    0.9537         4.0650             0.0036
+CALIBRATION: {'selected_model': 'Random Forest', 'raw_test_log_loss': 0.8460944773445629, 'calibrated_test_log_loss': 0.6092153262574299}
+NETWORK: demo nodes: 169 edges: 624 center: (51.519, -0.12669)
+EDGE PROXY SUMMARY: {'count': 624.0, 'mean': 0.10943075750749581, 'std': 0.00745968729695752, 'min': 0.08721045654842256, '25%': 0.10463576224937002, '50%': 0.10865736635992815, '75%': 0.11415408596105033, 'max': 0.1340189383667157}
+
+ROUTE RESULTS:
+    scenario     algorithm  success_rate  mean_km  mean_minutes  mean_proxy  mean_risk_weighted_minutes  mean_expanded  mean_runtime_ms
+   Blockage            A*           1.0    2.697        2.9948      0.1079                      3.6439           47.9           1.1868
+   Blockage      Dijkstra           1.0    2.697        2.9948      0.1079                      3.6439          105.2           0.4372
+   Blockage       Risk A*           1.0    2.697        2.9948      0.1076                      3.6416           59.3           1.3391
+   Blockage Risk Dijkstra           1.0    2.697        2.9948      0.1076                      3.6416          104.7           0.4622
+ Congestion            A*           1.0    2.697        3.4525      0.1086                      4.2029           52.8           1.2047
+ Congestion      Dijkstra           1.0    2.697        3.4525      0.1086                      4.2029          102.3           0.4080
+ Congestion       Risk A*           1.0    2.697        3.4525      0.1082                      4.2011           62.6           1.3792
+ Congestion Risk Dijkstra           1.0    2.697        3.4525      0.1082                      4.2011          102.5           0.4427
+     Normal            A*           1.0    2.647        2.9171      0.1081                      3.5489           45.8           1.1799
+     Normal      Dijkstra           1.0    2.647        2.9171      0.1081                      3.5489          102.3           0.4332
+     Normal       Risk A*           1.0    2.647        2.9171      0.1076                      3.5475           56.6           1.3374
+     Normal Risk Dijkstra           1.0    2.647        2.9171      0.1076                      3.5475          102.6           0.4176
+Unreachable            A*           0.0      NaN           NaN         NaN                         NaN          168.0           2.9663
+Unreachable      Dijkstra           0.0      NaN           NaN         NaN                         NaN          168.0           0.5997
+Unreachable       Risk A*           0.0      NaN           NaN         NaN                         NaN          168.0           3.1059
+Unreachable Risk Dijkstra           0.0      NaN           NaN         NaN                         NaN          168.0           0.5742
+
+RISK SENSITIVITY:
+  risk_weight  success  distance_km  estimated_minutes  severity_proxy  risk_weighted_minutes  objective_seconds  expanded_nodes  runtime_ms
+         0.0     True       2.4971             3.2585          0.1097                 3.2585           195.5093              44      1.6013
+         0.5     True       2.4971             3.2585          0.1097                 3.4372           206.2344              45      2.2617
+         1.0     True       2.4971             3.2585          0.1097                 3.6160           216.9595              48      1.3582
+         2.0     True       2.4971             3.2585          0.1097                 3.9735           238.4097              52      1.8497
+         4.0     True       2.4971             3.2585          0.1097                 4.6885           281.3102              56      1.3999
+         8.0     True       2.4971             3.2585          0.1097                 6.1185           367.1111              65      1.7124
+MAP: results/route_map.html
+
+DONE: /mnt/data/rescue_project/results 
+Prototype only: conditional severity proxy, estimated travel time and simulated disruptions; not emergency navigation.
